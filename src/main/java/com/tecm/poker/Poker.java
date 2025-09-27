@@ -2,13 +2,23 @@ package com.tecm.poker;
 
 import java.util.Scanner;
 
+
+
 public class Poker {
+    
+    public static void clearScreen() {
+        for (int i = 0; i < 50; i++) {
+           System.out.println();
+        }
+    }
+
     public static void main(String[] args) {
         Deck deck = new Deck();
         Scanner sc = new Scanner(System.in);
         int opcion;
 
         do {
+            clearScreen();
             System.out.println("\n=== MENÚ DE POKER ===");
             System.out.println("1. Mezclar el deck");
             System.out.println("2. Tomar la primera carta");
